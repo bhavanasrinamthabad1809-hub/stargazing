@@ -50,6 +50,13 @@ What if I ignore it?
 
 
 
+## editable source onshape link 
+
+ | [Link](https://cad.onshape.com/documents/f7453b3a09b8e65a28cb010f/w/930dc7c20bf144783d026267/e/1c24941507008d01d61bd51d) |
+
+
+
+
 ###  pcb
 schematic for my pcb 
 <img width="1920" height="1080" alt="Screenshot 2026-11-01 214705" src="https://github.com/user-attachments/assets/2ae9ec5c-d95f-4f67-9c3d-0795be7e12a1" />
