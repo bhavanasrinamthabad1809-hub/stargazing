@@ -1,6 +1,6 @@
 #  Stargazing
 
-**A panda-shaped task clock that nags me when it's time to start, yells when time's up, and gives me a star if I actually did the thing.**
+**A task clock that nags me when it's time to start, yells when time's up, and gives me a star if I actually did the thing.**
 
 
 
