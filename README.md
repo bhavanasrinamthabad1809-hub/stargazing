@@ -64,6 +64,8 @@ schematic for my pcb
 pcb 
 <img width="1920" height="1080" alt="Screenshot 2026-11-01 214755" src="https://github.com/user-attachments/assets/b4fe2c5b-f856-4b13-b285-f639c57abf4b" />
 
+update moved pcb to edge 
+
 3d model of my pcb
 <img width="1920" height="1080" alt="Screenshot 2026-11-01 234520" src="https://github.com/user-attachments/assets/35305021-4898-4b6a-9e5a-dfaaae265709" />
 
