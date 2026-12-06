@@ -133,15 +133,15 @@ Just look at it. It will tell you what to do
 | 10K Resistor |        1 | Pull-up resistor    | [link](https://robocraze.com/products/10k-resistor-pack-of-10) | $1|
 | switches  |        3 | User input buttons  | [link](https://www.amazon.in/gp/product/B0D9NGL25F/ref=ox_sc_act_title_6?smid=AJ6SIZC8YQDZX&psc=1) | $3.25 |
 |  buzzer |        1 | alarm  | [link](https://robu.in/product/1-month-warranty-1248/) | $0.53 |
-| PCB          |        1 | Custom-designed PCB | [link](https://jlcpcb.com/)  | $4|
+| PCB          |        1 | Custom-designed PCB | [link](https://robu.in/)  | $9.67 |
 | coin  battery | 1 | to work without the connection  | [Link](https://www.amazon.in/Microusb-Compatible-LIR2032-Rechargeable-Lithium/dp/B0DVCFHYPP/ref=pd_ci_mcx_mh_mcx_views_0_image?pd_rd_w=3fkGF&content-id=amzn1.sym.e8c4e9fa-b01e-4fcd-baf4-e39b1f74d04d%3Aamzn1.symc.30e3dbb4-8dd8-4bad-b7a1-a45bcdbc49b8&pf_rd_p=e8c4e9fa-b01e-4fcd-baf4-e39b1f74d04d&pf_rd_r=V9FM312QK4R5BZ1GMBEE&pd_rd_wg=6VyQf&pd_rd_r=a8b9df57-f77d-4994-88d4-a724bc4c2e68&pd_rd_i=B0DVCFHYPP) | $4.04 |
 | rtc module | 1 | time tracking | [Link](https://robu.in/product/ds3231-rtc-module-precise-real-time-clock-i2c-at24c32/) | $1.32 |
 | S8050 transistor | 1 | works as a switch to buzzer | [Link]() |  |
 | 1k resistor | 1 | to work without the connection  | [Link]() |  |
 | jumper wires | 1 | to solder with rtc  | [Link](https://robu.in/product/male-to-female-jumper-wires-40pcs-20cm/) | $0.53 |
 | 1N4148 diode | 1 | to solder with rtc  | [Link](https://robu.in/product/1n4148-multicomp-pro-1n4148-diode-ultrafast-recovery-150ma-75v-do-204ah-2-2/) | $0.16 |
-| m3screws | 1 | to solder with rtc  | [Link]() |  |
-| pcb case | 1 | to place pcb  | [Link](https://robu.in/product/numaker-abs-filament-pure-white-1-75-mm-1-kg/) | $8.21  |
+| m3screws | 8 | to fix the case | [Link](https://robu.in/product/easymech-m3-x-16mm-hex-allen-csk-ss-304-screw-dia-3mm-length-16mm/) | $1.07 |
+| pcb case | 1 | printing  | [Link](https://printlegion.hackclub.com/) | $8.21  |
 
 
 ## Made with
