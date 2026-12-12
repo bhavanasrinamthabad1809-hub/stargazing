@@ -1,3 +1,5 @@
+##stargazing
+
 So this is my project called Stargazing, and it's basically a desk clock that bugs me until I actually do my tasks.
 
  It has three buttons: Start, Done, and Not Done. It already has my tasks loaded into it, each with a start time and a deadline.
