@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 17.07h | 4 |
+| Week 4 | Tier 1 | 17.57h | 4 |
 
 ## Contents
 
@@ -199,7 +199,7 @@ i hope you have great day ahead
 
 ### 2026-12-12: added the zip files in the production folder
 
-**0.5h**
+**1h**
 
 added the zip files in the production folder
 
@@ -212,5 +212,7 @@ actually i wrote the readme by myself i use wispr flow i yap whatever i wanna wr
 so as per i have even not used wispr flow  just wrote everything up with hand in 3 questions how it works ? why it does  ?  how it works ? 
 
 ![Screenshot 2026-12-12 171519](https://halflife.hackclub-assets.com/sessions/k9cK7RFJqruSmBgZjJV0pElVN8uP2ZCX/88eb00ea3e2cdc1903fd87c479b41cb5f1d5010ca9fde94414556054105e9d35.png)
+
+updated the bom table 
 
 and  pictures and bom are same tools used same
