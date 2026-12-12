@@ -1,14 +1,16 @@
 ## STARGAZING
 
-So this is my project called Stargazing, and it's basically a desk clock that bugs me until I actually do my tasks.
+## Why I made this
 
- It has three buttons: Start, Done, and Not Done. It already has my tasks loaded into it, each with a start time and a deadline.
+I'm a huge procrastinator, and phone alarms and to-do apps don't work on me because I just swipe them away or avoid opening them. So I made a device to help me kill my procrastination. It's a real object on my desk that I can't swipe away.
 
-When the time hits the start time, the buzzer goes off to remind me that the task is on. If I don't press the Start button, it keeps beeping again and again to remind me. If I still don't press any button for 10 minutes, it counts the task as missed and moves on to the next one. At the deadline a siren goes off until I press Done or Not Done, and if I press Done I get a star in my little night sky.
+## What it does
 
-I used KiCad to design the PCB, and I used Onshape to make the case. Every single part I used is linked in the BOM.
+It has three buttons: Start, Done, and Not Done. It already has my tasks loaded into it, each with a start time and a deadline. When the start time hits, the buzzer goes off to remind me. At the deadline a siren goes off, and if I press Done I get a star in my little night sky. I don't type the tasks on the device itself, I write them from my phone over Wi-Fi, and no app is needed.
 
-It's also connected to an RTC module with a coin battery, so it doesn't depend only on the firmware for timing. Even with the power off, it keeps accurate time.
+## How it works
+
+When the time hits the start time, the buzzer keeps beeping until I press Start. If I don't press any button for 10 minutes, it counts the task as missed and moves on to the next one. I used KiCad to design the PCB and Onshape to make the case, and every part is linked in the BOM. It's connected to an RTC module with a coin battery, so it doesn't depend only on the firmware for timing. Even with the power off, it keeps accurate time.
 
 
 ## editable source onshape link 
