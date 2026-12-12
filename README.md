@@ -1,4 +1,4 @@
-##stargazing
+##STARGAZING
 
 So this is my project called Stargazing, and it's basically a desk clock that bugs me until I actually do my tasks.
 
