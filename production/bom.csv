@@ -1,0 +1,9 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+BZ1,Buzzer_12x9.5RM7.6,1,Buzzer,
+D11N4148,D_DO-35_SOD27_P7.62mm_Horizontal,1,D,
+J1,Display_128x64_096_I2C,1,Conn_01x04_Pin,
+J2,PinSocket_1x06_P2.54mm_Vertical,1,Conn_01x06_Pin,
+R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,1k,
+R2,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,10k,
+"SW1, SW2, SW3",SW_PUSH-12mm,3,SW_Push,
+U2,MODULE_ESP32-C3_SUPERMINI,1,ESP32-C3_SUPERMINI_SMD,
