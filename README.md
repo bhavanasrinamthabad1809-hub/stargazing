@@ -71,7 +71,7 @@ full box view
 
 ## Build week 
 
-going to add the keycaps in build week 
+going to add the keycaps in build week as it will be more easy .
 
 
 ## bill of materials 
