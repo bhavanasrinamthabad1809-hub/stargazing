@@ -69,6 +69,10 @@ full box view
 <img width="1347" height="650" alt="image" src="https://github.com/user-attachments/assets/86f19fb4-1dd8-4a1f-b5d1-2cb6ebb3b982" />
 
 
+## Build week 
+
+going to add the keycaps in build week 
+
 
 ## bill of materials 
 
