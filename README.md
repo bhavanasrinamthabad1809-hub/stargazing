@@ -69,9 +69,9 @@ full box view
 <img width="1347" height="650" alt="image" src="https://github.com/user-attachments/assets/86f19fb4-1dd8-4a1f-b5d1-2cb6ebb3b982" />
 
 
-## Build week 
+## Assembly guide 
 
-going to add the keycaps in build week as it will be more easy .
+i will not solder the switches(keycaps) i am planning to glue it to the enclosure on top .
 
 
 ## bill of materials 
