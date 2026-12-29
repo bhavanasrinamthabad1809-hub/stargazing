@@ -100,3 +100,7 @@ updated bom
 ## Made with
 
 KiCad, Onshape, , Arduino IDE, 
+
+## Build 
+
+build in progress , will be updated before jan 30
